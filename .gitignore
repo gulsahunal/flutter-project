@@ -1,0 +1,74 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs, temporary files and editor swap files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.class
+*.pyc
+
+# IDE files and local project settings
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Flutter and Dart generated files
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+coverage/
+**/doc/api/
+**/Flutter/ephemeral/
+**/Flutter/.last_build_id
+
+# Windows/CMake generated build files
+windows/runner/Debug/
+windows/runner/Profile/
+windows/runner/Release/
+windows/flutter/ephemeral/
+**/CMakeCache.txt
+**/CMakeFiles/
+**/cmake_install.cmake
+**/install_manifest.txt
+
+# Android generated build outputs
+android/.gradle/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/captures/
+android/.cxx/
+
+# iOS/macOS generated build outputs
+ios/Flutter/.last_build_id
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+macos/Flutter/ephemeral/
+
+# Local Flutter SDK and optional version-manager SDK
+/.tools/
+/.fvm/flutter_sdk/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Flutter symbolication and obfuscation outputs
+app.*.symbols
+app.*.map
+
+# Keep pubspec.lock committed for this Flutter application.
